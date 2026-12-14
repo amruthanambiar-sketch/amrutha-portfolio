@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!--head-->
+<title>Amrutha O K Portfolio</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Amrutha O K, Social Media Specialist. Social media management, content strategy and copywriting, content creation, lead generation and campaign strategy.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Figtree:wght@400;500;700;800&family=Shantell+Sans:wght@500;700&display=swap">
+<style>
+/* Layout: sticker-board bands of colour, sticky section title on the left, work pinned on the right. Single bright theme by choice. */
+:root{
+--ink:#25104d;--white:#fff;
+--sun:#ffd53d;--gum:#ff86c8;--pink:#ff4f9f;--blush:#ffe3f2;--lilac:#d3c2ff;--mint:#93efd3;--sky:#a8e2ff;--tang:#ffa24c;--cobalt:#4a45e0;--grape:#35167d;
+--display:"Bagel Fat One","Arial Rounded MT Bold",system-ui,sans-serif;
+--text:"Figtree",system-ui,sans-serif;
+--hand:"Shantell Sans","Comic Sans MS",cursive;
+--bar:4rem;--pad:clamp(1.25rem,3.4vw,3rem);--pop:cubic-bezier(.3,1.5,.5,1);--ease:cubic-bezier(.22,.8,.24,1);
+--side-l:max(var(--pad),env(safe-area-inset-left,0px));--side-r:max(var(--pad),env(safe-area-inset-right,0px));
+color-scheme:light}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--sun);color:var(--ink);font-family:var(--text);font-size:1.075rem;line-height:1.65;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4,p,ul,figure,blockquote{margin:0;padding:0}ul{list-style:none}
+h1,h2,h3{font-weight:400;font-family:var(--display);line-height:1.12;text-wrap:balance}
+img{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px;box-shadow:0 0 0 6px var(--white)}
+::selection{background:var(--pink);color:var(--ink)}
+/* top bar */
+header{position:fixed;top:env(safe-area-inset-top,0px);left:0;right:0;z-index:30;background:var(--white);border-bottom:3px solid var(--ink)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--white);z-index:31}
+.bar{height:var(--bar);max-width:90rem;margin:0 auto;display:flex;align-items:center;gap:1.25rem;padding-left:var(--side-l);padding-right:var(--side-r)}
+.bar b{font-family:var(--display);font-weight:400;font-size:1.25rem;white-space:nowrap}
+nav{display:flex;gap:.2rem;margin-left:auto;overflow-x:auto;scrollbar-width:none;min-width:0;padding:.4rem 0}
+nav::-webkit-scrollbar{display:none}
+nav a{white-space:nowrap;text-decoration:none;font-size:.88rem;font-weight:700;padding:.2rem .68rem;border-radius:99px;border:2px solid transparent;transition:background .3s,transform .3s var(--pop),border-color .3s}
+nav a:hover{border-color:var(--ink)}
+nav a.on{background:var(--sun);border-color:var(--ink);transform:rotate(-3deg)}
+@media(max-width:720px){.bar b{display:none}nav{margin-left:0}}
+/* bands with scalloped tops */
+section{position:relative;background:var(--bg);scroll-margin-top:var(--bar)}
+section+section::before{content:"";position:absolute;left:0;right:0;top:-15px;height:16px;background:radial-gradient(circle at 16px 16px,var(--bg) 15.5px,transparent 16px) repeat-x;background-size:32px 32px}
+.wrap{max-width:90rem;margin:0 auto;display:grid;grid-template-columns:minmax(0,27%) minmax(0,1fr);gap:var(--pad);padding:calc(var(--pad)*1.8) var(--side-r) calc(var(--pad)*2) var(--side-l);transition:opacity .5s}
+.js section:not(.on):not(.hero) .wrap{opacity:.45}
+.lab h2{position:sticky;top:calc(var(--bar) + env(safe-area-inset-top,0px) + 2rem);font-size:clamp(1.9rem,3vw,2.9rem)}
+.body{display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(1.8rem,3.5vw,2.8rem);align-content:start;min-width:0}
+@media(max-width:960px){.wrap{grid-template-columns:minmax(0,1fr);gap:1.5rem}.lab h2{position:static;font-size:2.1rem}}
+.dark{color:var(--white)}
+.copy{max-width:64ch}.copy p+p{margin-top:1rem}
+h3{font-size:clamp(1.45rem,2.3vw,2rem)}
+.hand{font-family:var(--hand);font-weight:700;font-size:clamp(1.3rem,2.2vw,1.8rem);line-height:1.4}
+.card{background:var(--white);color:var(--ink);border:3px solid var(--ink);border-radius:1.4rem;box-shadow:7px 7px 0 var(--ink)}
+.btn{display:inline-block;justify-self:start;text-decoration:none;font-weight:800;background:var(--sun);color:var(--ink);border:3px solid var(--ink);border-radius:99px;padding:.55rem 1.5rem;box-shadow:4px 4px 0 var(--ink);transition:transform .2s var(--pop),box-shadow .2s}
+.btn:hover{transform:translate(-2px,-3px) rotate(-2deg);box-shadow:7px 8px 0 var(--ink)}
+.btn:active{transform:translate(3px,3px);box-shadow:0 0 0 var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:.6rem}
+.chips li{background:var(--white);color:var(--ink);border:2px solid var(--ink);border-radius:1.2rem;line-height:1.45;padding:.2rem .9rem;font-weight:700;font-size:.95rem}
+/* pinned pictures */
+.pic{display:block;width:100%;padding:.4rem;margin:0;background:var(--white);border:3px solid var(--ink);border-radius:1rem;cursor:zoom-in;transform:rotate(var(--tilt,0deg));transition:transform .35s var(--pop),box-shadow .35s;box-shadow:5px 5px 0 var(--ink)}
+.pic:hover,.pic:focus-visible{transform:rotate(0) scale(1.035);box-shadow:9px 11px 0 var(--ink);position:relative;z-index:2}
+.pic img{width:100%;height:auto;border-radius:.55rem}
+/* hero */
+.hero{min-height:100svh;display:grid;align-items:center;background:var(--sun)}
+.hero .wrap{width:100%;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);align-items:center;padding-top:calc(var(--bar) + 2.5rem);padding-bottom:5rem}
+h1{font-size:clamp(4rem,12vw,10.5rem);line-height:.92}
+h1 .w{display:inline-block;margin-right:.18em}
+.role{display:inline-block;margin-top:1.6rem;background:var(--pink);border:3px solid var(--ink);border-radius:99px;padding:.5rem 1.4rem;font-family:var(--display);font-size:clamp(1.05rem,2.2vw,1.8rem);box-shadow:5px 5px 0 var(--ink);rotate:-2deg}
+.tag{display:block;font-family:var(--hand);font-weight:700;font-size:1.3rem;margin-bottom:1rem;rotate:-3deg;width:max-content}
+.links{display:flex;flex-wrap:wrap;gap:1rem;margin-top:2rem}.links:empty{display:none}
+.stage{position:relative;justify-self:center;width:min(100%,26rem);aspect-ratio:1}
+.blob{position:absolute;inset:9%;overflow:hidden;background:var(--white);border:4px solid var(--ink);box-shadow:12px 12px 0 var(--cobalt);border-radius:58% 42% 52% 48%/48% 55% 45% 52%;animation:morph 11s ease-in-out infinite alternate}
+.blob img{width:100%;height:100%;object-fit:cover;transform:scale(1.24)}
+@keyframes morph{to{border-radius:44% 56% 42% 58%/56% 44% 56% 44%}}
+.stk{position:absolute;width:var(--s,5rem);height:var(--s,5rem);padding:0;border:0;background:none;cursor:grab;touch-action:none;translate:var(--x,0) var(--y,0);filter:drop-shadow(4px 5px 0 rgba(37,16,77,.3));animation:wob 4s ease-in-out infinite alternate;z-index:3}
+.stk:active{cursor:grabbing;animation-play-state:paused;scale:1.15}
+.stk svg{width:100%;height:100%;overflow:visible;stroke:var(--ink);stroke-width:4;stroke-linejoin:round;stroke-linecap:round;pointer-events:none}
+@keyframes wob{from{rotate:-12deg}to{rotate:12deg}}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.stage{width:min(100%,21rem)}}
+/* about */
+.lead{font-size:clamp(1.25rem,2.1vw,1.7rem);line-height:1.6;max-width:56ch;font-weight:500}
+/* contents */
+.toc{display:flex;flex-wrap:wrap;gap:1.4rem}
+.toc li{flex:1 1 15rem;display:flex}
+.toc a{width:100%;text-decoration:none;padding:1.3rem 1.4rem 1.5rem;background:var(--c);transform:rotate(var(--tilt));transition:transform .3s var(--pop),box-shadow .3s}
+.toc a:hover{transform:rotate(0) translateY(-6px);box-shadow:10px 12px 0 var(--ink)}
+.toc i{display:block;font-style:normal;font-family:var(--display);font-size:3.2rem;line-height:1}
+.toc strong{display:block;font-family:var(--display);font-weight:400;font-size:1.3rem;line-height:1.2;margin:.5rem 0}
+.toc span{display:block;font-size:1rem;line-height:1.5}
+/* social */
+.feature{max-width:46rem}
+.quote{font-family:var(--hand);font-weight:700;font-size:clamp(1.35rem,2.4vw,2rem);line-height:1.45;padding:1.4rem 1.7rem;max-width:34ch;background:var(--sun);rotate:-1.5deg;position:relative}
+.quote::after{content:"";position:absolute;left:2.5rem;bottom:-15px;width:24px;height:24px;background:var(--sun);border:solid var(--ink);border-width:0 3px 3px 0;transform:rotate(45deg)}
+.works{display:flex;flex-wrap:wrap;gap:1.4rem;align-items:center;justify-content:center}
+.works li{flex:var(--r) 1 calc(var(--r)*13rem);max-width:calc(var(--r)*19rem);min-width:0}
+/* results */
+.shots{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:1.4rem;align-items:center}
+.shots>*{grid-column:span 6;min-width:0}
+.shots .s3{grid-column:span 3}.shots .s5{grid-column:span 5}.shots .s4{grid-column:span 4}
+.sticky{background:var(--sun);border:3px solid var(--ink);box-shadow:6px 6px 0 var(--ink);padding:1.4rem 1.2rem;font-family:var(--hand);font-weight:700;font-size:1.2rem;line-height:1.5;rotate:4deg;border-radius:.3rem .3rem 2.2rem .3rem}
+@media(max-width:720px){.shots>*,.shots .s3,.shots .s4,.shots .s5{grid-column:1/-1}}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(12rem,1fr));gap:1.6rem}
+.stats li{aspect-ratio:1;max-width:17rem;width:100%;justify-self:center;border-radius:50%;border:3px solid var(--ink);background:var(--c);box-shadow:7px 7px 0 var(--ink);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:1.5rem}
+.stats b{font-family:var(--display);font-weight:400;font-size:clamp(2.8rem,5vw,4.2rem);line-height:1}
+.stats span{font-weight:700;max-width:16ch;line-height:1.35;margin-top:.4rem}
+/* tools */
+.tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1.6rem}
+.tools>li{padding:1.3rem;background:var(--c)}
+.tools h3{font-size:1.25rem;margin-bottom:1rem;min-height:2.3em}
+/* strategy */
+.plan{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,22rem);gap:2rem;align-items:center}
+.cal figcaption{font-family:var(--hand);font-size:.95rem;margin-top:1rem;text-align:center}
+@media(max-width:720px){.plan{grid-template-columns:minmax(0,1fr)}.cal{max-width:24rem}}
+/* blogs */
+.blog{display:grid;grid-template-columns:minmax(0,17rem) minmax(0,1fr);gap:1.6rem;padding:1.4rem;align-items:center}
+.blog img{width:100%;border-radius:.8rem;border:3px solid var(--ink)}
+.blog div{display:grid;gap:.8rem}
+.blog h4{font-family:var(--display);font-weight:400;font-size:1.4rem;line-height:1.25}
+@media(max-width:720px){.blog{grid-template-columns:minmax(0,1fr)}}
+/* creative */
+.posts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.8rem;align-items:center}
+.posts>div{display:grid;gap:2.2rem}
+@media(max-width:720px){.posts{grid-template-columns:minmax(0,1fr)}}
+/* design */
+.sub{font-size:1.4rem;margin-bottom:.6rem}
+.contrib{display:grid;grid-template-columns:repeat(auto-fit,minmax(17rem,1fr));gap:.8rem;margin-top:1rem}
+.contrib li{background:var(--white);color:var(--ink);border-radius:1rem;padding:.8rem 1rem .8rem 2.7rem;position:relative;line-height:1.5;font-weight:500}
+.contrib li::before{content:"";position:absolute;left:1rem;top:1.05rem;width:1rem;height:1rem;background:var(--pink);clip-path:polygon(50% 0,63% 37%,100% 50%,63% 63%,50% 100%,37% 63%,0 50%,37% 37%)}
+.grid{display:flex;flex-wrap:wrap;justify-content:center;gap:1.4rem}
+.grid li{width:calc((100% - 5.6rem)/5);min-width:0}
+.grid .pic{box-shadow:5px 5px 0 var(--pink)}
+@media(max-width:1180px){.grid li{width:calc((100% - 2.8rem)/3)}}
+@media(max-width:600px){.grid li{width:calc((100% - 1.4rem)/2)}}
+/* closing */
+.end h2.big{font-size:clamp(2.8rem,7vw,6.2rem);line-height:1}
+.end .wrap{grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center;padding-block:calc(var(--pad)*3)}
+.end p{max-width:52ch;font-size:1.3rem;font-weight:500}.end .links{justify-content:center;margin:0}
+footer{background:var(--ink);color:var(--white);text-align:center;font-weight:700;padding:1.6rem var(--side-r) 1.8rem var(--side-l)}
+/* scroll button */
+.next{position:fixed;right:calc(1.2rem + env(safe-area-inset-right,0px));bottom:calc(1.2rem + env(safe-area-inset-bottom,0px));z-index:25;width:7rem;height:7rem;padding:0;border:3px solid var(--ink);border-radius:50%;background:var(--white);color:var(--ink);box-shadow:4px 4px 0 var(--ink);cursor:pointer;display:grid;place-items:center;transition:background .25s,opacity .4s,transform .4s var(--pop)}
+.next:hover{background:var(--sun);transform:scale(1.1)}
+.next.off{opacity:0;visibility:hidden;transform:translateY(1rem)}
+.next .ring{position:absolute;inset:0;width:100%;height:100%;animation:spin 14s linear infinite}
+.next .ring text{font-family:var(--text);font-size:10px;font-weight:800;fill:currentColor;text-transform:uppercase}
+.next .arr{width:1.8rem;height:1.8rem;animation:bob 1.4s ease-in-out infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes bob{50%{translate:0 .35rem}}
+@media(max-width:760px){.next{width:4.6rem;height:4.6rem}.next .arr{width:1.4rem;height:1.4rem}}
+/* zoom viewer */
+dialog{border:3px solid var(--ink);border-radius:1.2rem;padding:.6rem;background:var(--white);max-width:min(94vw,72rem);max-height:92vh;overflow:auto}
+dialog::backdrop{background:rgba(37,16,77,.86)}
+dialog img{margin:0 auto;border-radius:.6rem;height:auto;object-fit:contain;max-height:calc(92vh - 5rem)}
+dialog form{display:flex;justify-content:flex-end;margin-bottom:.5rem}
+dialog button{font:800 .95rem var(--text);color:var(--ink);background:var(--sun);border:2px solid var(--ink);border-radius:99px;padding:.25rem 1rem;cursor:pointer}
+/* blur + bounce reveal */
+.js .rv{opacity:0;translate:0 2rem;filter:blur(10px);transition:opacity .8s var(--ease) var(--d,0s),translate .9s var(--pop) var(--d,0s),filter .8s var(--ease) var(--d,0s)}
+.js .rv.in{opacity:1;translate:none;filter:none}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .rv{opacity:1;translate:none;filter:none;transition:none}.blob,.stk,.next .ring,.next .arr{animation:none}.js section:not(.on) .wrap{opacity:1}}
+</style>
+<script>document.documentElement.classList.add("js")</script>
+<!--/head-->
+</head>
+<body>
+<!--body-->
+<header><div class="bar"><b>Amrutha O K</b>
+<nav id="nav" aria-label="Sections"><a href="#about">About Me</a><a href="#contents">Contents</a><a href="#social">Social</a><a href="#results">Results</a><a href="#tools">Tools</a><a href="#strategy">Strategy</a><a href="#copywriting">Copywriting</a><a href="#creative">Creative</a><a href="#design">Design</a><a href="#leads">Leads</a><a href="#campaigns">Campaigns</a><a href="#connect">Connect</a></nav></div></header>
+
+<main>
+<section class="hero" id="top" style="--bg:var(--sun)"><div class="wrap">
+  <div>
+    <p class="tag rv">Portfolio Content</p>
+    <h1 data-split>AMRUTHA O&nbsp;K</h1>
+    <p class="role rv" style="--d:.45s">SOCIAL MEDIA SPECIALIST</p>
+    <div class="links" data-links></div>
+  </div>
+  <div class="stage rv" style="--d:.25s">
+    <div class="blob"><img src="images/portrait.png" alt="Amrutha O K" width="212" height="209"></div>
+    <button class="stk" type="button" aria-label="Heart sticker, drag to move" style="top:2%;left:4%;--s:5.4rem"><svg viewBox="0 0 100 100"><path fill="#ff4f9f" d="M50 88C18 66 8 50 8 32 8 19 18 10 30 10c9 0 16 5 20 13 4-8 11-13 20-13 12 0 22 9 22 22 0 18-10 34-42 56Z"/></svg></button>
+    <button class="stk" type="button" aria-label="Comment sticker, drag to move" style="top:8%;right:0;--s:5rem;animation-delay:-1.3s"><svg viewBox="0 0 100 100"><path fill="#93efd3" d="M50 10c24 0 42 15 42 35S74 80 50 80c-5 0-10-.6-14-2L14 90l7-20C13 63 8 55 8 45 8 25 26 10 50 10Z"/><path fill="none" d="M32 45h.1M50 45h.1M68 45h.1" style="stroke-width:10"/></svg></button>
+    <button class="stk" type="button" aria-label="Like sticker, drag to move" style="bottom:6%;left:0;--s:5.2rem;animation-delay:-2.4s"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="44" fill="#4a45e0"/><path fill="#fff" d="M25 47h12v28H25zM42 47l12-23c8 0 11 7 8 19h14c5 0 7 4 6 8l-5 19c-1 3-4 5-7 5H42Z"/></svg></button>
+    <button class="stk" type="button" aria-label="Sparkle sticker, drag to move" style="bottom:3%;right:6%;--s:4.4rem;animation-delay:-3.1s"><svg viewBox="0 0 100 100"><path fill="#fff" d="M50 4c6 28 18 40 46 46-28 6-40 18-46 46C44 68 32 56 4 50 32 44 44 32 50 4Z"/></svg></button>
+  </div>
+</div></section>
+
+<section id="about" style="--bg:var(--gum)"><div class="wrap">
+  <div class="lab"><h2>About Me</h2></div>
+  <div class="body">
+    <h3 class="rv">Hi, my name is Amrutha O K.</h3>
+    <p class="lead rv">I've spent the last 5+ years living and breathing digital, building social media strategies for AI and SaaS companies across the US that actually move the needle, not just the metrics dashboard. From scaling B2B campaigns on LinkedIn to orchestrating full-funnel content across Instagram, YouTube, Google, and beyond, I know what it takes to cut through the noise in competitive markets. I'm obsessed with the intersection of creativity and data where a great idea meets an optimized targeting strategy and turns into real pipeline. If you want someone who brings both the strategic thinking and the hands-on execution to grow your brand in the digital space, that's exactly the work I show up for every day.</p>
+  </div>
+</div></section>
+
+<section id="contents" style="--bg:var(--blush)"><div class="wrap">
+  <div class="lab"><h2>Contents</h2></div>
+  <div class="body"><ul class="toc rv">
+    <li><a class="card" href="#social" style="--c:var(--sun);--tilt:-2deg"><i>1.</i><strong>Social Media Management</strong><span>Managed and scaled multiple brand and corporate social profiles across platforms.</span></a></li>
+    <li><a class="card" href="#strategy" style="--c:var(--mint);--tilt:1.5deg"><i>2.</i><strong>Content Strategy &amp; Copywriting</strong><span>Built end-to-end content ecosystems for brand communication and demand generation.</span></a></li>
+    <li><a class="card" href="#creative" style="--c:var(--lilac);--tilt:-1deg"><i>3.</i><strong>Content Creation</strong><span>Create frameworks that match audience interest to business goals with a steady brand tone.</span></a></li>
+    <li><a class="card" href="#leads" style="--c:var(--tang);--tilt:1.8deg"><i>4.</i><strong>Lead Generation</strong><span>Designed lead journeys from MQL definition and lifecycle tracking through segmented nurturing.</span></a></li>
+    <li><a class="card" href="#campaigns" style="--c:var(--sky);--tilt:-1.5deg"><i>5.</i><strong>Campaign Strategy</strong><span>Planned, tested and optimized LinkedIn and Google Ads campaigns using measurable learning and pipeline attribution.</span></a></li>
+  </ul></div>
+</div></section>
+
+<section id="social" style="--bg:var(--lilac)"><div class="wrap">
+  <div class="lab"><h2>1. Social Media Management</h2></div>
+  <div class="body">
+    <p class="copy rv">At Tezo, I work across the social and content space, keeping things active, relevant, and always moving. I create content, manage daily publishing and scheduling across platforms, and make sure everything stays aligned with the broader content direction and calendar. I refine profiles with strong bios, branding, keywords, and CTAs, and keep a close eye on performance using platform analytics and Google Analytics. I also pull together weekly and monthly reports that turn data into clear, actionable insights to keep improving what we put out next.</p>
+    <div class="feature rv"><button class="pic" type="button" style="--tilt:1deg"><img src="images/img1.png" alt="Recent Tezo posts in the LinkedIn page manager" loading="lazy"></button></div>
+    <blockquote class="quote card rv">“I like making sure content isn’t just seen, but actually does something.”</blockquote>
+    <div class="rv"><h3>Some of My Works</h3><p>The portfolio showcases social media content and creative work.</p></div>
+    <ul class="works rv">
+      <li style="--r:.8"><button class="pic" type="button" style="--tilt:-2.5deg"><img src="images/img2.png" alt="Tezo creative: Margin is hard to win back" loading="lazy"></button></li>
+      <li style="--r:.83"><button class="pic" type="button" style="--tilt:1.5deg"><img src="images/img3.png" alt="Tezo creative: Your Agent Portal Is Up but Users Can't Submit" loading="lazy"></button></li>
+      <li style="--r:.82"><button class="pic" type="button" style="--tilt:-1deg"><img src="images/img4.png" alt="Tezo employee spotlight: Anumolu Sri Nidhi" loading="lazy"></button></li>
+      <li style="--r:.9"><button class="pic" type="button" style="--tilt:2deg"><img src="images/img5.png" alt="Creative for insurance leaders about claims workflow" loading="lazy"></button></li>
+      <li style="--r:1"><button class="pic" type="button" style="--tilt:1.5deg"><img src="images/img6.png" alt="OMAIL video: Breathe life into your emails" loading="lazy"></button></li>
+      <li style="--r:1.19"><button class="pic" type="button" style="--tilt:-1.5deg"><img src="images/img7.png" alt="OTRIM carousel: Top 4 Tips for Success" loading="lazy"></button></li>
+      <li style="--r:.81"><button class="pic" type="button" style="--tilt:2deg"><img src="images/img8.png" alt="Tezo creative: software you rent and software you build" loading="lazy"></button></li>
+      <li style="--r:1.9"><button class="pic" type="button" style="--tilt:-1deg"><img src="images/img9.png" alt="Tezo video: Human in the Loop with Ipshita Sur" loading="lazy"></button></li>
+      <li style="--r:.99"><button class="pic" type="button" style="--tilt:1.5deg"><img src="images/img9-2.png" alt="OMAIL video: Inbox chaos? Not anymore" loading="lazy"></button></li>
+    </ul>
+  </div>
+</div></section>
+
+<section id="results" style="--bg:var(--mint)"><div class="wrap">
+  <div class="lab"><h2>What's the Result?</h2></div>
+  <div class="body">
+    <h3 class="rv">Achievements</h3>
+    <div class="shots rv">
+      <div><button class="pic" type="button" style="--tilt:-1deg"><img src="images/img10.png" alt="LinkedIn analytics: 272,167 impressions, 2,653 reactions, 130 comments, 25 reposts" loading="lazy"></button></div>
+      <div><button class="pic" type="button" style="--tilt:1deg"><img src="images/img11.png" alt="ONPASSIVE Instagram profile with 40.5k followers" loading="lazy"></button></div>
+      <div class="s3"><button class="pic" type="button" style="--tilt:1.5deg"><img src="images/img12.png" alt="Tezo LinkedIn page with 79,702 followers" loading="lazy"></button></div>
+      <div class="s5"><button class="pic" type="button" style="--tilt:-1.5deg"><img src="images/img13.png" alt="ONPASSIVE YouTube channel with 487K subscribers" loading="lazy"></button></div>
+      <p class="sticky s4">Expanded social media following from 50K to 80K in 18 months</p>
+    </div>
+    <ul class="stats rv">
+      <li style="--c:var(--sun)"><b>750K+</b> <span>Community channels built.</span></li>
+      <li style="--c:var(--gum)"><b>100+</b> <span>Content assets published.</span></li>
+      <li style="--c:var(--white)"><b>50+</b> <span>campaigns successfully delivered.</span></li>
+    </ul>
+  </div>
+</div></section>
+
+<section id="tools" class="dark" style="--bg:var(--cobalt)"><div class="wrap">
+  <div class="lab"><h2>Tools I Use to Drive Impact</h2></div>
+  <div class="body"><ul class="tools rv">
+    <li class="card" style="--c:var(--sun)"><h3>1. Management &amp; Scheduling</h3><ul class="chips"><li>HubSpot</li><li>LinkedIn</li><li>Hootsuite</li><li>Meta Business Suite</li></ul></li>
+    <li class="card" style="--c:var(--gum)"><h3>2. Content Creation &amp; Design</h3><ul class="chips"><li>Canva</li><li>Figma</li><li>VN</li><li>Claude</li></ul></li>
+    <li class="card" style="--c:var(--mint)"><h3>3. Analytics &amp; Performance Tracking</h3><ul class="chips"><li>Google Analytics 4</li><li>LinkedIn Campaign Manager</li><li>Looker Studio</li></ul></li>
+    <li class="card" style="--c:var(--tang)"><h3>4. Copywriting</h3><ul class="chips"><li>GPT Chat</li><li>Claude</li><li>Grammarly</li></ul></li>
+    <li class="card" style="--c:var(--sky)"><h3>5. SEO &amp; Competitor Research</h3><ul class="chips"><li>Google Trends</li><li>Semrush</li><li>Ahrefs</li><li>AnswerThePublic</li></ul></li>
+    <li class="card" style="--c:var(--lilac)"><h3>6. Campaign Tracking</h3><ul class="chips"><li>Google Tag Manager</li><li>Google Search Console</li><li>HubSpot</li><li>LinkedIn Campaign Manager</li><li>HubSpot</li></ul></li>
+  </ul></div>
+</div></section>
+
+<section id="strategy" style="--bg:var(--sun)"><div class="wrap">
+  <div class="lab"><h2>Content Strategy</h2></div>
+  <div class="body">
+    <div class="plan rv">
+      <div class="copy">
+        <p>Great content doesn't happen by accident, it's planned, paced, and written with a point of view. Here is how I map out a brand's social calendar to keep publishing consistent.</p>
+        <p>Every social calendar starts with a content pillar map, what we post, why, and for whom. I block dates in advance so the team always knows what's publishing, on which platform, and how it ties back to the broader narrative for that month.</p>
+      </div>
+      <figure class="cal"><button class="pic" type="button" style="--tilt:2.5deg"><img src="images/calendar.png" alt="April 2026 content calendar with highlighted publishing dates" loading="lazy"></button><figcaption>Portfolio visual: April 2026 social media content calendar.</figcaption></figure>
+    </div>
+    <p class="copy rv">For me, great content starts long before the post goes live. Every highlighted date on this calendar is carefully mapped to a marketing goal, from increasing visibility and attracting new leads to strengthening brand authority and fostering community engagement. Every post earns its place on the calendar and contributes to a bigger story.</p>
+  </div>
+</div></section>
+
+<section id="copywriting" style="--bg:var(--blush)"><div class="wrap">
+  <div class="lab"><h2>Copywriting</h2></div>
+  <div class="body">
+    <div class="rv"><h3>Blogs</h3><p class="copy">Long-form SEO pieces written to position Tezo as a trusted voice in retail AI.</p></div>
+    <article class="blog card rv">
+      <img src="images/blog1.png" alt="Blog cover: AI in Retail, demand forecasting for holiday sales" loading="lazy">
+      <div><h4>Smarter Holiday Demand Forecasting Through Retail AI</h4>
+      <p>A thought leadership article on the role of AI in retail demand forecasting, highlighting how predictive analytics, inventory optimization, and personalization strategies help businesses maximize holiday sales performance.</p>
+      <a class="btn" href="https://org.tezo.com/blog/smarter-holiday-demand-forecasting-through-retail-ai/" target="_blank" rel="noopener">Read More</a></div>
+    </article>
+    <article class="blog card rv">
+      <img src="images/blog2.png" alt="Blog cover: AI Quote Automation for Holiday Last-Mile Delivery Success" loading="lazy">
+      <div><h4>AI Quote Automation for Holiday Last-Mile Delivery Success</h4>
+      <p>A B2B technology article on AI quote-to-order automation, highlighting its role in accelerating fulfilment, optimizing delivery operations, protecting margins, and enhancing customer satisfaction during peak retail periods.</p>
+      <a class="btn" href="https://org.tezo.com/blog/ai-quote-automation-for-holiday-last-mile-delivery-success/" target="_blank" rel="noopener">Read More</a></div>
+    </article>
+  </div>
+</div></section>
+
+<section id="creative" style="--bg:var(--sky)"><div class="wrap">
+  <div class="lab"><h2>Content Creation</h2></div>
+  <div class="body">
+    <h3 class="rv">Creative content</h3>
+    <div class="posts rv">
+      <button class="pic" type="button" style="--tilt:-1.5deg"><img src="images/img14.png" alt="Tezo LinkedIn post about retail promotions and gross margin" loading="lazy"></button>
+      <div>
+        <button class="pic" type="button" style="--tilt:2deg"><img src="images/img15.png" alt="ONPASSIVE caption for ONET Clubs" loading="lazy"></button>
+        <button class="pic" type="button" style="--tilt:-1deg"><img src="images/img16.png" alt="ONPASSIVE caption for OTRACKER analytics" loading="lazy"></button>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section id="design" class="dark" style="--bg:var(--grape)"><div class="wrap">
+  <div class="lab"><h2>Graphic Designing</h2></div>
+  <div class="body">
+    <p class="copy rv">Tezo is a technology and digital transformation company that partners with businesses to build intelligent, scalable digital solutions. Its expertise spans Artificial Intelligence, Data Engineering, Analytics, Cloud Modernisation and Digital Product Development.</p>
+    <p class="copy rv">The company focuses on helping enterprises modernise operations, leverage data and adopt emerging technologies to drive business outcomes.</p>
+    <div class="rv"><h3 class="sub">Project Overview</h3><p class="copy">Designed digital marketing creatives and campaign assets to strengthen Tezo's online presence and communicate its technology offerings to a B2B audience.</p></div>
+    <div class="rv"><h3 class="sub">My Contributions</h3><ul class="contrib">
+      <li>Designed social media creatives for LinkedIn and other digital platforms.</li>
+      <li>Developed technology-focused promotional and thought leadership graphics.</li>
+      <li>Created campaign visuals for B2B lead generation initiatives.</li>
+      <li>Designed data-driven marketing creatives and performance reports.</li>
+      <li>Maintained visual consistency across digital communication.</li>
+      <li>Created promotional graphics for webinars, announcements and company updates.</li>
+    </ul></div>
+    <ul class="grid rv">
+      <li><button class="pic" type="button" style="--tilt:-2deg"><img src="images/img17.png" alt="You're not bad at building products" loading="lazy"></button></li>
+      <li><button class="pic" type="button" style="--tilt:1.5deg"><img src="images/img18.png" alt="What you see, what you don't" loading="lazy"></button></li>
+      <li><button class="pic" type="button" style="--tilt:-1deg"><img src="images/img19.png" alt="AI system stuck in pilot? Let us get it to production" loading="lazy"></button></li>
+      <li><button class="pic" type="button" style="--tilt:2deg"><img src="images/img20.png" alt="The fastest-growing AI market right now isn't AI" loading="lazy"></button></li>
+      <li><button class="pic" type="button" style="--tilt:-1.5deg"><img src="images/img21.png" alt="Forecast chart: 2.8bn to 4.8bn to 7.7bn dollars" loading="lazy"></button></li>
+      <li><button class="pic" type="button" style="--tilt:1deg"><img src="images/img22.png" alt="Four categories carry that growth" loading="lazy"></button></li>
+      <li><button class="pic" type="button" style="--tilt:-2deg"><img src="images/img23.png" alt="Everybody is budgeting to build agents" loading="lazy"></button></li>
+      <li><button class="pic" type="button" style="--tilt:1.5deg"><img src="images/img24.png" alt="Attacks on AI agents by 2029" loading="lazy"></button></li>
+      <li><button class="pic" type="button" style="--tilt:-1deg"><img src="images/img25.png" alt="22% have scaled AI, 85% are increasing AI spend" loading="lazy"></button></li>
+      <li><button class="pic" type="button" style="--tilt:2deg"><img src="images/img26.png" alt="11% could not say what their function spent on AI" loading="lazy"></button></li>
+      <li><button class="pic" type="button" style="--tilt:-1.5deg"><img src="images/img27.png" alt="81% of high performers and 29% of low performers" loading="lazy"></button></li>
+      <li><button class="pic" type="button" style="--tilt:1deg"><img src="images/img28.png" alt="The 2027 line on that chart is next year's budget" loading="lazy"></button></li>
+      <li><button class="pic" type="button" style="--tilt:-1deg"><img src="images/img29.png" alt="Event creative: We don't just sell you the AI" loading="lazy"></button></li>
+    </ul>
+  </div>
+</div></section>
+
+<section id="leads" style="--bg:var(--tang)"><div class="wrap">
+  <div class="lab"><h2>4. Lead Lifecycle Strategy</h2></div>
+  <div class="body">
+    <p class="hand rv">A lead is a person in motion, so I design for the journey.</p>
+    <p class="lead rv">It starts with a shared definition of what makes someone an MQL and what makes them sales-ready. In HubSpot, I map each stage, track where leads move, and find the exact point where they stall. Then nurture takes over. Clean, segmented data feeds workflows and emails that meet each lead where they are, so the first call with sales feels like the next step, not a cold start.</p>
+    <ul class="chips rv"><li>HubSpot CRM</li><li>GA4</li></ul>
+  </div>
+</div></section>
+
+<section id="campaigns" style="--bg:var(--mint)"><div class="wrap">
+  <div class="lab"><h2>5. Campaign Strategy</h2></div>
+  <div class="body">
+    <p class="hand rv">Paid media is a series of small bets, so I run it like a lab.</p>
+    <p class="copy rv">Every LinkedIn and Google Ads campaign begins with one question: what are we trying to learn? Audience, budget, and creative are set to answer it, and I change one variable at a time. Winners get more budget, and losers get documented. UTMs trace every result back to pipeline, and dashboards turn it into the next test.</p>
+    <ul class="chips rv"><li>LinkedIn Campaign Manager</li><li>Google Ads</li><li>GA4</li><li>Looker Studio</li></ul>
+    <div class="rv"><button class="pic" type="button"><img src="images/img30.png" alt="LinkedIn Campaign Manager: 48,320 reach, 682 clicks, 20 leads" loading="lazy"></button></div>
+  </div>
+</div></section>
+
+<section id="connect" class="end" style="--bg:var(--pink)"><div class="wrap">
+  <h2 class="big rv">Got a brand that needs a plan?</h2>
+  <p class="rv">If something here sounded like what your team needs, I’d love to hear about it. Tell me what you’re building and I’ll bring the ideas (and the spreadsheet).</p>
+  <div class="links" data-links></div>
+</div></section>
+</main>
+<footer>Amrutha O K | Social Media Specialist</footer>
+
+<button class="next" id="next" type="button" aria-label="Scroll to next section"><svg class="ring" viewBox="0 0 120 120" aria-hidden="true"><defs><path id="c" d="M60 60m-44 0a44 44 0 1 1 88 0a44 44 0 1 1-88 0"/></defs><text><textPath href="#c" textLength="272" lengthAdjust="spacing">Scroll to next section · </textPath></text></svg><svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v15M5 13l7 7 7-7"/></svg></button>
+<dialog id="viewer" aria-label="Enlarged image"><form method="dialog"><button>Close</button></form><img alt=""></dialog>
+
+<script>
+(function(){
+/* Add contact details here. A button appears only when its value is filled in.
+   resume: file name placed next to index.html, e.g. "Amrutha_OK_Resume.pdf" */
+var CONTACT={resume:"",email:"",linkedin:""};
+document.querySelectorAll("[data-links]").forEach(function(box){
+[["Resume",CONTACT.resume],["Let's connect!",CONTACT.email&&"mailto:"+CONTACT.email],["LinkedIn",CONTACT.linkedin]].forEach(function(p){
+if(!p[1])return;var a=document.createElement("a");a.className="btn";a.textContent=p[0];a.href=p[1];
+if(p[0]==="Resume")a.download="";else{a.target="_blank";a.rel="noopener"}box.appendChild(a)})});
+
+var h=document.querySelector("[data-split]");
+h.innerHTML=h.textContent.split(" ").map(function(w,i){return '<span class="w rv" style="--d:'+(i*.14)+'s">'+w+'</span>'}).join(" ");
+var els=document.querySelectorAll(".rv");
+if("IntersectionObserver" in window){
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:0,rootMargin:"0px 0px -6% 0px"});
+els.forEach(function(el){io.observe(el)});
+}else els.forEach(function(el){el.classList.add("in")});
+
+/* section highlight */
+var secs=[].slice.call(document.querySelectorAll("main > section[id]")).filter(function(x){return x.id!=="top"}),links=[].slice.call(document.querySelectorAll("#nav a")),nav=document.getElementById("nav"),last=null;
+function atEnd(){return innerHeight+scrollY>=document.documentElement.scrollHeight-8}
+function calc(){var y=innerHeight*.5;
+secs.forEach(function(x){var r=x.getBoundingClientRect();x.classList.toggle("on",r.top<innerHeight*.68&&r.bottom>innerHeight*.32)});
+var cur=null;secs.forEach(function(x){var r=x.getBoundingClientRect();if(r.top<=y&&r.bottom>y)cur=x.id});
+if(atEnd()){cur="connect";secs[secs.length-1].classList.add("on")}
+links.forEach(function(a){a.classList.toggle("on",a.hash==="#"+cur)});
+if(cur!==last){last=cur;var a=document.querySelector("#nav a.on");
+nav.scrollTo({left:a?a.offsetLeft-nav.offsetLeft-nav.clientWidth/2+a.offsetWidth/2:0,behavior:"smooth"})}}
+
+/* scroll to next section */
+var nb=document.getElementById("next"),all=[].slice.call(document.querySelectorAll("main > section"));
+nb.addEventListener("click",function(){var t=all.filter(function(s){return s.getBoundingClientRect().top>90})[0];if(t)t.scrollIntoView({block:"start"});else scrollTo({top:document.documentElement.scrollHeight})});
+function upd(){calc();nb.classList.toggle("off",atEnd())}
+addEventListener("scroll",upd,{passive:true});addEventListener("resize",upd);upd();
+
+/* draggable stickers (arrow keys work too) */
+document.querySelectorAll(".stk").forEach(function(s){var x=0,y=0,sx,sy,drag=false;
+function set(){s.style.setProperty("--x",x+"px");s.style.setProperty("--y",y+"px")}
+s.addEventListener("pointerdown",function(e){drag=true;sx=e.clientX-x;sy=e.clientY-y;s.setPointerCapture(e.pointerId)});
+s.addEventListener("pointermove",function(e){if(!drag)return;x=e.clientX-sx;y=e.clientY-sy;set()});
+s.addEventListener("pointerup",function(){drag=false});s.addEventListener("pointercancel",function(){drag=false});
+s.addEventListener("keydown",function(e){var m={ArrowLeft:[-16,0],ArrowRight:[16,0],ArrowUp:[0,-16],ArrowDown:[0,16]}[e.key];if(m){e.preventDefault();x+=m[0];y+=m[1];set()}})});
+
+/* click a picture to enlarge */
+var d=document.getElementById("viewer"),di=d.querySelector("img");
+document.querySelectorAll("button.pic").forEach(function(b){b.addEventListener("click",function(){var i=b.querySelector("img");di.src=i.src;di.alt=i.alt;
+di.style.width=Math.min(i.naturalWidth*2,Math.max(i.naturalWidth,1100))+"px";d.showModal()})});
+d.addEventListener("click",function(e){if(e.target===d||e.target===di)d.close()});
+})();
+</script>
+<!--/body-->
+</body>
+</html>
